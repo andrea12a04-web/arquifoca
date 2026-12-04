@@ -6,13 +6,13 @@ Este script: 1) aplica parches de texto verificados (cada uno debe aparecer exac
 3) añade mods/*.css, y 4) escribe arquifoca.html (Claude), web/index.html (GitHub Pages) y test.html (pruebas)."""
 import os, re, sys, shutil, json
 H = os.path.dirname(os.path.abspath(__file__))
-MODS = ["vocab_data.js", "vocab.js", "lessons_v34.js", "foca_v34.js"]          # orden de carga
-CSS = ["v34.css"]
+MODS = ["vocab_data.js", "vocab.js", "lessons_v34.js", "foca_v34.js", "audio_nav_v35.js"]          # orden de carga
+CSS = ["v34.css", "v35.css"]
 ANCHOR = "boot();\n})();"
 PATCHES = [
     ("const views = { cuenta: vCuenta,", "const views = { vocabulario: vVocabulario, cuenta: vCuenta,"),
 ]
-TEST_EXPOSE = """window.__AF = { get S() { return S; }, get UI() { return UI; }, render, go, LESSONS: typeof LESSONS !== "undefined" ? LESSONS : null,
+TEST_EXPOSE = """window.__AF = { get X35() { return typeof AF35 !== "undefined" ? AF35 : null; }, get S() { return S; }, get UI() { return UI; }, render, go, LESSONS: typeof LESSONS !== "undefined" ? LESSONS : null,
   TOPICS, QUESTIONS, PROBLEMS, TV_ITEMS, RO_OBRAS, HI_Q: typeof HI_Q !== "undefined" ? HI_Q : null, EGEL, EG_BY, BIB, SC_ACTS, MEDALS, NAV, VOC: typeof VOC !== "undefined" ? VOC : null,
   vocState: typeof vocState === "function" ? vocState : null, focaCtx: typeof focaCtx === "function" ? focaCtx : null, get FOCA() { return FOCA; },
   tvStart: typeof tvStart === "function" ? tvStart : null, roStart: typeof roStart === "function" ? roStart : null, egStart: typeof egStart === "function" ? egStart : null, egUI: typeof egUI === "function" ? egUI : null,

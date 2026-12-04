@@ -1,0 +1,10 @@
+/* v35: diálogo de salida del simulacro y aviso de simulacro guardado */
+.x35wrap{position:fixed;inset:0;z-index:9000;display:grid;place-items:center;padding:20px;background:color-mix(in srgb,var(--ink,#1b1b1b) 42%,transparent);backdrop-filter:blur(3px)}
+.x35dlg{max-width:420px;width:100%;padding:22px;gap:12px;box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.x35dlg h2{font-size:1.15rem;margin:0}
+.x35dlg .btn{width:100%;justify-content:center}
+.x35dlg .x35quit{color:var(--bad,#b3261e)}
+@media (prefers-reduced-motion:no-preference){.x35dlg{animation:x35in .18s ease-out}}
+@keyframes x35in{from{transform:translateY(8px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.x35res{border-left:4px solid var(--accent,#c96)}
+.musbar[tabindex]:focus-visible{outline:2px solid var(--accent,#c96);outline-offset:3px}
