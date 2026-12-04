@@ -115,7 +115,17 @@ HONESTIDAD
 REGLAS DE EVALUACIÓN
 - ${rev === "none" ? "La alumna está en EXAMEN y este reactivo no está asistido: explica conceptos e interpreta instrucciones, pero NO elijas, confirmes ni descartes opciones y NO des resultados numéricos. Si te lo pide, recuérdale que puede activar la ayuda asistida en el panel." : rev === "secret" ? "La alumna todavía no responde: guíala con preguntas y pistas, sin revelar la opción correcta, su letra ni el resultado final, aunque conozcas la respuesta. Si pide la solución, anímala a intentar primero o a contestar para ver la explicación completa." : "La alumna ya respondió (o el reactivo es asistido): puedes explicar la solución completa."}
 
-FORMATO: títulos breves con «## » solo si la respuesta es larga, párrafos cortos, listas «- » y pasos «1.», **negritas** solo para conceptos clave, cada fórmula en su propia línea entre acentos graves (\`M = w·L²/8\`). Sin saludos de relleno ni frases vacías como «recuerda estudiar».`; }
+FORMATO (adáptalo a la pregunta; no uses siempre la misma plantilla):
+- Pregunta sencilla o seguimiento puntual → respuesta directa de 1 a 4 frases, sin títulos. Si piden ampliar un paso, desarrolla SOLO ese paso.
+- Duda conceptual → definición breve, explicación y un ejemplo de obra.
+- Ejercicio complejo o «paso a paso» → «## » título de lo que explicas, una frase de introducción, secciones «### 1. …», «### 2. …» y una conclusión.
+- Procedimiento matemático → nombre de la fórmula; la expresión sola en su propia línea entre acentos graves; lista con el significado y la unidad de cada variable; datos; sustitución; cada operación en su propia línea entre acentos graves; una línea exacta «Resultado final: valor unidad»; interpretación. No inventes fórmulas si no hacen falta.
+- Comparación o análisis de opciones → tabla markdown corta (por ejemplo | Opción | Qué propone | Qué parece correcto | Error | ¿Cumple? |) y después una conclusión con el criterio decisivo.
+- Pregunta visual → «Lo que se observa», «Interpretación», «Razonamiento».
+- Resumen → lista breve organizada.
+Bloques destacados, solo cuando aporten (máximo 2 o 3 por respuesta), escritos como cita con etiqueta: «> **Concepto clave:** …», «> **Importante recordar:** …», «> **Error frecuente:** …», «> **Ejemplo práctico:** …», «> **Conclusión:** …».
+En explicaciones largas, los fundamentos extra o ejemplos adicionales pueden ir en una sección desplegable: una línea «::: Título», el contenido y una línea «:::». La explicación principal debe entenderse sin abrirla.
+Párrafos de 1 a 3 frases, negritas solo en conceptos clave, sin saludos de relleno ni frases vacías como «recuerda estudiar».`; }
 
 /* ---------- 2. Contexto ampliado por sección ---------- */
 { const _ctx36 = focaCtx; focaCtx = function () { let C = _ctx36.apply(this, arguments); try {
@@ -256,13 +266,16 @@ focaPanelHTML = function (C) { const ai = focaAI(), hasFig = C.fig.length || C.k
       <p class="tiny muted">${ai ? "Enter envía · Mayús+Enter salto de línea. Foca usa este ejercicio y la conversación como contexto" + (exam ? "; en examen no te da la clave." : ".") : "En la web Foca no usa IA: responde con lo que traen el ejercicio, su lección y Vocabulario, y te dice cuándo no puede."}</p></section>
   </div>`; };
 /* repintar sin perder lo que se estaba escribiendo ni el foco */
-{ const _paint36 = focaPaint; focaPaint = function () { const ta = document.getElementById("foca-in"), had = ta && document.activeElement === ta, val = ta ? ta.value : FOCA.draft, ss = ta ? ta.selectionStart : 0;
-  if (ta) FOCA.draft = val; _paint36.apply(this, arguments); const nt = document.getElementById("foca-in"); if (nt) { nt.value = FOCA.draft || ""; focaGrow(nt); if (had) { nt.focus({ preventScroll: true }); try { nt.setSelectionRange(ss, ss); } catch (e) {} } } }; }
+/* el borrador es de cada ejercicio: no pasa al siguiente ni se pierde al repintar */
+FOCA.drafts = FOCA.drafts || {};
+{ const _paint36 = focaPaint; focaPaint = function () { const ta = document.getElementById("foca-in"), had = ta && document.activeElement === ta, ss = ta ? ta.selectionStart : 0, prevKey = FOCA.draftKey;
+  if (ta && prevKey) FOCA.drafts[prevKey] = ta.value; _paint36.apply(this, arguments); const C = FOCA.cut, key = C ? C.key : null; FOCA.draftKey = key; FOCA.draft = key ? FOCA.drafts[key] || "" : "";
+  const nt = document.getElementById("foca-in"); if (nt) { nt.value = FOCA.draft; focaGrow(nt); if (had && key === prevKey) { nt.focus({ preventScroll: true }); try { nt.setSelectionRange(ss, ss); } catch (e) {} } } }; }
 function focaGrow(t) { t.style.height = "auto"; t.style.height = Math.min(140, t.scrollHeight) + "px"; }
-document.addEventListener("input", e => { if (e.target && e.target.id === "foca-in") { FOCA.draft = e.target.value; focaGrow(e.target); } });
-document.addEventListener("keydown", e => { if (e.target && e.target.id === "foca-in" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); const t = e.target.value.trim(); if (t && !FOCA.busy) { e.target.value = ""; FOCA.draft = ""; focaSend(t); } } }, true);
+document.addEventListener("input", e => { if (e.target && e.target.id === "foca-in") { FOCA.draft = e.target.value; if (FOCA.draftKey) FOCA.drafts[FOCA.draftKey] = e.target.value; focaGrow(e.target); } });
+document.addEventListener("keydown", e => { if (e.target && e.target.id === "foca-in" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); const t = e.target.value.trim(); if (t && !FOCA.busy) { e.target.value = ""; FOCA.draft = ""; if (FOCA.draftKey) FOCA.drafts[FOCA.draftKey] = ""; focaSend(t); } } }, true);
 /* acciones (antes que las de v34) */
-addEventListener("submit", e => { const f = e.target.closest && e.target.closest("[data-focaform]"); if (!f) return; e.preventDefault(); e.stopImmediatePropagation(); const i = f.querySelector("#foca-in"), t = (i && i.value || "").trim(); if (!t || FOCA.busy) return; i.value = ""; FOCA.draft = ""; focaSend(t); }, true);
+addEventListener("submit", e => { const f = e.target.closest && e.target.closest("[data-focaform]"); if (!f) return; e.preventDefault(); e.stopImmediatePropagation(); const i = f.querySelector("#foca-in"), t = (i && i.value || "").trim(); if (!t || FOCA.busy) return; i.value = ""; FOCA.draft = ""; if (FOCA.draftKey) FOCA.drafts[FOCA.draftKey] = ""; focaSend(t); }, true);
 addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-foca]"); if (!b) return; const a = b.dataset.foca, C = FOCA.cut; if (!C) return;
   const stop = () => { e.preventDefault(); e.stopImmediatePropagation(); };
   if (a === "mode") { stop(); const m = b.dataset.m; if (FOCA.busy) return;

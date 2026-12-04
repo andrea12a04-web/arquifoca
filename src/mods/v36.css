@@ -1,6 +1,6 @@
 /* v36 Foca Tutora: chat legible con formato */
 #focapanel .fcform{display:flex;gap:8px;align-items:flex-end}
-#focapanel .fcform textarea{flex:1;resize:none;min-height:40px;max-height:140px;padding:9px 12px;border-radius:14px;border:1px solid var(--line,#d9d2c5);background:var(--card,#fff);color:inherit;font:inherit;line-height:1.4}
+#focapanel .fcform textarea{flex:1;resize:none;min-height:40px;max-height:140px;padding:9px 12px;border-radius:14px;border:1px solid var(--line,#d9d2c5);background:var(--field-bg);color:var(--field-ink);font:inherit;line-height:1.4}
 #focapanel .fcform textarea:focus-visible{outline:2px solid var(--accent,#c96);outline-offset:1px}
 #focapanel .fcmsg{max-width:100%;overflow-wrap:anywhere}
 #focapanel .fcmsg.ai .fcmd{line-height:1.55}

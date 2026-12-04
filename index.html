@@ -3014,7 +3014,7 @@ body.wfull .fcmsg.ai { background: #1F2A40; color: #EEF3FA; } body.wfull .fcpaso
 
 /* v36 Foca Tutora: chat legible con formato */
 #focapanel .fcform{display:flex;gap:8px;align-items:flex-end}
-#focapanel .fcform textarea{flex:1;resize:none;min-height:40px;max-height:140px;padding:9px 12px;border-radius:14px;border:1px solid var(--line,#d9d2c5);background:var(--card,#fff);color:inherit;font:inherit;line-height:1.4}
+#focapanel .fcform textarea{flex:1;resize:none;min-height:40px;max-height:140px;padding:9px 12px;border-radius:14px;border:1px solid var(--line,#d9d2c5);background:var(--field-bg);color:var(--field-ink);font:inherit;line-height:1.4}
 #focapanel .fcform textarea:focus-visible{outline:2px solid var(--accent,#c96);outline-offset:1px}
 #focapanel .fcmsg{max-width:100%;overflow-wrap:anywhere}
 #focapanel .fcmsg.ai .fcmd{line-height:1.55}
@@ -3026,6 +3026,162 @@ body.wfull .fcmsg.ai { background: #1F2A40; color: #EEF3FA; } body.wfull .fcpaso
 #focapanel .fcmsg.err{border-left:3px solid var(--bad,#b3261e)}
 #focapanel .fcmsg .btn{margin-top:8px}
 #focapanel .fcopt[disabled]{opacity:.55}
+
+/* Tipografías locales (OFL-1.1, vía @fontsource; subconjunto latino, incluye acentos y ñ) */
+@font-face{font-family:"AF Questrial";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/questrial-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Montserrat";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/montserrat-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Montserrat";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/montserrat-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Montserrat";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/montserrat-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Montserrat";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/montserrat-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Montserrat";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/montserrat-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Montserrat";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/montserrat-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Inter";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/inter-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Inter";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/inter-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Inter";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/inter-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Inter";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/inter-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Inter";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/inter-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Inter";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/inter-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lato";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/lato-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lato";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/lato-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lato";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/lato-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Open Sans";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/open-sans-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Open Sans";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/open-sans-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Open Sans";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/open-sans-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Open Sans";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/open-sans-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Open Sans";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/open-sans-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Nunito Sans";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/nunito-sans-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Nunito Sans";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/nunito-sans-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Nunito Sans";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/nunito-sans-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Nunito Sans";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/nunito-sans-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Nunito Sans";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/nunito-sans-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Nunito Sans";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/nunito-sans-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Source Sans 3";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/source-sans-3-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Source Sans 3";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/source-sans-3-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Source Sans 3";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/source-sans-3-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Source Sans 3";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/source-sans-3-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Source Sans 3";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/source-sans-3-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Source Sans 3";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/source-sans-3-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Roboto";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/roboto-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Roboto";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/roboto-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Roboto";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/roboto-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Roboto";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/roboto-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Roboto";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/roboto-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Roboto";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/roboto-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Atkinson Hyperlegible";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/atkinson-hyperlegible-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/atkinson-hyperlegible-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lexend";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/lexend-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lexend";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/lexend-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lexend";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/lexend-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lexend";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/lexend-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lexend";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/lexend-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Lexend";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/lexend-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF IBM Plex Sans";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/ibm-plex-sans-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF IBM Plex Sans";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/ibm-plex-sans-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/ibm-plex-sans-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/ibm-plex-sans-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/ibm-plex-sans-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF IBM Plex Sans";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/ibm-plex-sans-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Literata";font-style:normal;font-weight:200;font-display:swap;src:url("fonts/literata-200.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Literata";font-style:normal;font-weight:300;font-display:swap;src:url("fonts/literata-300.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Literata";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/literata-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Literata";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/literata-500.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Literata";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/literata-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"AF Literata";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/literata-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* ===== v37 · Campos de escritura: tokens por tema ===== */
+:root{--field-bg:var(--surface-2);--field-ink:var(--ink);--field-ph:color-mix(in srgb,var(--ink) 60%,var(--surface));--field-caret:var(--blue);--field-line:var(--line-2);--field-focus:var(--blue);--field-dis:color-mix(in srgb,var(--ink) 48%,var(--surface));--field-sel-bg:color-mix(in srgb,var(--blue) 32%,var(--surface));--field-sel-ink:var(--ink);--field-bad:var(--bad,#C2453A);--field-warn:#B7791F}
+html.dk{color-scheme:dark;--field-ph:color-mix(in srgb,var(--ink) 62%,var(--surface));--field-sel-bg:color-mix(in srgb,var(--blue) 45%,var(--surface))}
+html:not(.dk){color-scheme:light}
+input,textarea,select,[contenteditable="true"]{color:var(--field-ink);caret-color:var(--field-caret)}
+::placeholder{color:var(--field-ph);opacity:1}
+input::placeholder,textarea::placeholder{color:var(--field-ph);opacity:1}
+::selection{background:var(--field-sel-bg);color:var(--field-sel-ink)}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--field-focus);outline-offset:1px}
+input:disabled,textarea:disabled,select:disabled{color:var(--field-dis);-webkit-text-fill-color:var(--field-dis);opacity:1;cursor:not-allowed}
+input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus,textarea:-webkit-autofill,select:-webkit-autofill{-webkit-text-fill-color:var(--field-ink);caret-color:var(--field-caret);box-shadow:0 0 0 1000px var(--field-bg) inset;transition:background-color 9999s ease-out 0s}
+select option,select optgroup{background-color:var(--surface);color:var(--ink)}
+[aria-invalid="true"],.field-error{border-color:var(--field-bad)!important;box-shadow:0 0 0 2px color-mix(in srgb,var(--field-bad) 25%,transparent)}
+.field-warn{border-color:var(--field-warn)!important}
+/* ===== v37 · Lectura: tamaño, grosor, familia, interlineado y espaciado independientes ===== */
+html{font-synthesis-weight:none}
+b,strong,h1,h2,h3,h4,h5,.btn,th,summary{font-synthesis-weight:auto}
+body{font-weight:var(--fw-body,400)}
+b,strong{font-weight:max(600,min(800,calc(var(--fw-body,400) + 250)))}
+p,li,dd,blockquote,.qtext,.opt,.readtxt,.lesson-body,.fcmsg,.fcq,.fx,.msg,.vcard-d,.coach-msg,.feedback,.expl,.small{letter-spacing:var(--ls,0em)}
+p,li,dd,blockquote,.qtext,.opt,.readtxt,.fcq,.fx,.msg .fx,.vcard-d,.coach-msg,.feedback,.expl p{line-height:var(--lh,1.5)}
+html.rd-justify :is(.lesson-body p,.readtxt p,.readtxt,.fx p,.readprev p,.lzbody p){text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+@media (max-width:520px){html.rd-justify :is(.lesson-body p,.readtxt p,.readtxt,.fx p,.readprev p,.lzbody p){text-align:left}}
+/* textos grandes: que nada se salga */
+.page,.card,.opt,.fcbody,.msg{overflow-wrap:anywhere}
+.opt span:last-child,.chip,.tvchip{min-width:0}
+/* configuración de lectura */
+.rdset h3{font-size:1rem;margin-bottom:6px}
+.rdsec{display:flex;flex-direction:column;gap:8px;padding-top:4px;border-top:1px solid var(--line)}
+.rdsec:first-of-type{border-top:0}
+.rdfonts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.rdfont{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;padding:10px 12px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;min-height:58px}
+.rdfont.on{border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 18%,transparent)}
+.rdfont-aa{grid-row:1/3;font-size:1.5rem;font-weight:400;line-height:1;color:var(--ink)}
+.rdfont b{font-weight:500;font-size:.88rem;font-synthesis-weight:none}
+.rdfont .tiny{grid-column:2;line-height:1.3}
+.rdrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.rdrow input[type=range]{flex:1 1 180px;min-width:140px}
+.rdrow select{min-width:200px;flex:1 1 200px}
+.rdprev{max-width:var(--read-w,760px);padding:16px 18px;border-radius:14px;background:var(--surface-2);font-size:.95rem}
+.rdprev .rdph{font-family:var(--f-display);font-size:1.15rem;margin-bottom:8px}
+.rdprev p+p{margin-top:.7em}
+.tvchip[disabled]{opacity:.45;cursor:not-allowed}
+/* ===== v37 · Explicaciones de Foca y del Tutor: clases breves y ordenadas ===== */
+.fx{display:flex;flex-direction:column;gap:.62em;font-size:.95em}
+.fx>*{margin:0}
+.fx .fx-h{font-family:var(--f-display);font-weight:600;color:var(--ink);line-height:1.25;margin-top:.5em}
+.fx .fx-h3{font-size:1.06em}
+.fx .fx-h4{font-size:.98em;color:var(--ink-2)}
+.fx>.fx-h:first-child,.fx>.fx-idx+.fx-h{margin-top:0}
+.fx .fx-list{padding-left:1.3em;display:flex;flex-direction:column;gap:.3em}
+.fx ol.fx-list>li::marker{font-weight:600;color:var(--blue)}
+.fx .fx-formula{font-family:var(--f-mono);font-size:.92em;padding:.6em .85em;border-radius:10px;background:color-mix(in srgb,var(--blue) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--blue) 18%,transparent);overflow-x:auto;display:flex;flex-direction:column;gap:.25em}
+.fx code.mdc{font-family:var(--f-mono);font-size:.9em;padding:1px 5px;border-radius:6px;background:color-mix(in srgb,var(--blue) 10%,transparent)}
+.fx .fx-call{padding:.55em .8em .6em;border-radius:10px;border-left:3px solid var(--fxc,var(--line-2));background:color-mix(in srgb,var(--fxc,var(--line-2)) 8%,var(--surface));display:flex;flex-direction:column;gap:.35em}
+.fx .fx-lab{font-size:.72em;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:color-mix(in srgb,var(--fxc,var(--ink)) 75%,var(--ink))}
+.fx .fx-concepto{--fxc:var(--blue)}
+.fx .fx-importante{--fxc:#B98A1D}
+.fx .fx-error{--fxc:#C2453A}
+.fx .fx-ejemplo{--fxc:#2F8F6B}
+.fx .fx-conclusion{--fxc:#7A5BC4}
+.fx .fx-pasos,.fx .fx-nota{--fxc:var(--line-2)}
+.fx .fx-more{border:1px solid var(--line);border-radius:10px;padding:.35em .8em}
+.fx .fx-more>summary{cursor:pointer;font-weight:600;font-size:.92em;color:var(--ink-2);padding:.2em 0}
+.fx .fx-more-in{display:flex;flex-direction:column;gap:.55em;padding:.4em 0 .3em}
+.fx .fx-idx{font-size:.88em;color:var(--ink-2)}
+.fx .fx-idx summary{cursor:pointer;font-weight:600}
+.fx .fx-idx ol{margin:.3em 0 0;padding-left:1.3em}
+.fx .fx-idx button{background:none;border:0;padding:2px 0;color:var(--blue);cursor:pointer;text-align:left;font:inherit}
+.fx .fx-hr{border:0;border-top:1px solid var(--line);margin:.3em 0}
+.fx .fx-code{font-family:var(--f-mono);font-size:.85em;white-space:pre-wrap;padding:.6em .8em;border-radius:10px;background:var(--surface-2);overflow-x:auto}
+.fx .fx-tbl{overflow-x:auto;border-radius:10px;border:1px solid var(--line)}
+.fx .fx-tbl table{border-collapse:collapse;width:100%;font-size:.88em}
+.fx .fx-tbl th{background:var(--surface-2);text-align:left;font-weight:600}
+.fx .fx-tbl th,.fx .fx-tbl td{padding:.45em .6em;border-bottom:1px solid var(--line);vertical-align:top}
+.fx .fx-tbl tr:last-child td{border-bottom:0}
+#focapanel .fcbody,#tutor .msgs{container-type:inline-size}
+@container (max-width:460px){
+  .fx .fx-wide table,.fx .fx-wide tbody,.fx .fx-wide tr,.fx .fx-wide td{display:block;width:100%}
+  .fx .fx-wide thead{display:none}
+  .fx .fx-wide tr{padding:.45em .6em;border-bottom:1px solid var(--line)}
+  .fx .fx-wide tr:last-child{border-bottom:0}
+  .fx .fx-wide td{border:0;padding:.15em 0}
+  .fx .fx-wide td::before{content:attr(data-l);display:block;font-size:.72em;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
+  .fx .fx-wide td:first-child{font-weight:600}
+}
+.fx .mdres{margin:0}
+.search input::placeholder{color:var(--field-ph)}
+.level>div,.level>.grow,.level>span.grow{min-width:0}
+select{max-width:100%}
+.vtabs{flex-wrap:wrap}
+.row.between>div{min-width:0}
+.chip{max-width:100%;white-space:normal}
+.fx .mdres{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 
 </style>
 <div id="root"></div>
@@ -17349,7 +17505,17 @@ HONESTIDAD
 REGLAS DE EVALUACIÓN
 - ${rev === "none" ? "La alumna está en EXAMEN y este reactivo no está asistido: explica conceptos e interpreta instrucciones, pero NO elijas, confirmes ni descartes opciones y NO des resultados numéricos. Si te lo pide, recuérdale que puede activar la ayuda asistida en el panel." : rev === "secret" ? "La alumna todavía no responde: guíala con preguntas y pistas, sin revelar la opción correcta, su letra ni el resultado final, aunque conozcas la respuesta. Si pide la solución, anímala a intentar primero o a contestar para ver la explicación completa." : "La alumna ya respondió (o el reactivo es asistido): puedes explicar la solución completa."}
 
-FORMATO: títulos breves con «## » solo si la respuesta es larga, párrafos cortos, listas «- » y pasos «1.», **negritas** solo para conceptos clave, cada fórmula en su propia línea entre acentos graves (\`M = w·L²/8\`). Sin saludos de relleno ni frases vacías como «recuerda estudiar».`; }
+FORMATO (adáptalo a la pregunta; no uses siempre la misma plantilla):
+- Pregunta sencilla o seguimiento puntual → respuesta directa de 1 a 4 frases, sin títulos. Si piden ampliar un paso, desarrolla SOLO ese paso.
+- Duda conceptual → definición breve, explicación y un ejemplo de obra.
+- Ejercicio complejo o «paso a paso» → «## » título de lo que explicas, una frase de introducción, secciones «### 1. …», «### 2. …» y una conclusión.
+- Procedimiento matemático → nombre de la fórmula; la expresión sola en su propia línea entre acentos graves; lista con el significado y la unidad de cada variable; datos; sustitución; cada operación en su propia línea entre acentos graves; una línea exacta «Resultado final: valor unidad»; interpretación. No inventes fórmulas si no hacen falta.
+- Comparación o análisis de opciones → tabla markdown corta (por ejemplo | Opción | Qué propone | Qué parece correcto | Error | ¿Cumple? |) y después una conclusión con el criterio decisivo.
+- Pregunta visual → «Lo que se observa», «Interpretación», «Razonamiento».
+- Resumen → lista breve organizada.
+Bloques destacados, solo cuando aporten (máximo 2 o 3 por respuesta), escritos como cita con etiqueta: «> **Concepto clave:** …», «> **Importante recordar:** …», «> **Error frecuente:** …», «> **Ejemplo práctico:** …», «> **Conclusión:** …».
+En explicaciones largas, los fundamentos extra o ejemplos adicionales pueden ir en una sección desplegable: una línea «::: Título», el contenido y una línea «:::». La explicación principal debe entenderse sin abrirla.
+Párrafos de 1 a 3 frases, negritas solo en conceptos clave, sin saludos de relleno ni frases vacías como «recuerda estudiar».`; }
 
 /* ---------- 2. Contexto ampliado por sección ---------- */
 { const _ctx36 = focaCtx; focaCtx = function () { let C = _ctx36.apply(this, arguments); try {
@@ -17490,13 +17656,16 @@ focaPanelHTML = function (C) { const ai = focaAI(), hasFig = C.fig.length || C.k
       <p class="tiny muted">${ai ? "Enter envía · Mayús+Enter salto de línea. Foca usa este ejercicio y la conversación como contexto" + (exam ? "; en examen no te da la clave." : ".") : "En la web Foca no usa IA: responde con lo que traen el ejercicio, su lección y Vocabulario, y te dice cuándo no puede."}</p></section>
   </div>`; };
 /* repintar sin perder lo que se estaba escribiendo ni el foco */
-{ const _paint36 = focaPaint; focaPaint = function () { const ta = document.getElementById("foca-in"), had = ta && document.activeElement === ta, val = ta ? ta.value : FOCA.draft, ss = ta ? ta.selectionStart : 0;
-  if (ta) FOCA.draft = val; _paint36.apply(this, arguments); const nt = document.getElementById("foca-in"); if (nt) { nt.value = FOCA.draft || ""; focaGrow(nt); if (had) { nt.focus({ preventScroll: true }); try { nt.setSelectionRange(ss, ss); } catch (e) {} } } }; }
+/* el borrador es de cada ejercicio: no pasa al siguiente ni se pierde al repintar */
+FOCA.drafts = FOCA.drafts || {};
+{ const _paint36 = focaPaint; focaPaint = function () { const ta = document.getElementById("foca-in"), had = ta && document.activeElement === ta, ss = ta ? ta.selectionStart : 0, prevKey = FOCA.draftKey;
+  if (ta && prevKey) FOCA.drafts[prevKey] = ta.value; _paint36.apply(this, arguments); const C = FOCA.cut, key = C ? C.key : null; FOCA.draftKey = key; FOCA.draft = key ? FOCA.drafts[key] || "" : "";
+  const nt = document.getElementById("foca-in"); if (nt) { nt.value = FOCA.draft; focaGrow(nt); if (had && key === prevKey) { nt.focus({ preventScroll: true }); try { nt.setSelectionRange(ss, ss); } catch (e) {} } } }; }
 function focaGrow(t) { t.style.height = "auto"; t.style.height = Math.min(140, t.scrollHeight) + "px"; }
-document.addEventListener("input", e => { if (e.target && e.target.id === "foca-in") { FOCA.draft = e.target.value; focaGrow(e.target); } });
-document.addEventListener("keydown", e => { if (e.target && e.target.id === "foca-in" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); const t = e.target.value.trim(); if (t && !FOCA.busy) { e.target.value = ""; FOCA.draft = ""; focaSend(t); } } }, true);
+document.addEventListener("input", e => { if (e.target && e.target.id === "foca-in") { FOCA.draft = e.target.value; if (FOCA.draftKey) FOCA.drafts[FOCA.draftKey] = e.target.value; focaGrow(e.target); } });
+document.addEventListener("keydown", e => { if (e.target && e.target.id === "foca-in" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); const t = e.target.value.trim(); if (t && !FOCA.busy) { e.target.value = ""; FOCA.draft = ""; if (FOCA.draftKey) FOCA.drafts[FOCA.draftKey] = ""; focaSend(t); } } }, true);
 /* acciones (antes que las de v34) */
-addEventListener("submit", e => { const f = e.target.closest && e.target.closest("[data-focaform]"); if (!f) return; e.preventDefault(); e.stopImmediatePropagation(); const i = f.querySelector("#foca-in"), t = (i && i.value || "").trim(); if (!t || FOCA.busy) return; i.value = ""; FOCA.draft = ""; focaSend(t); }, true);
+addEventListener("submit", e => { const f = e.target.closest && e.target.closest("[data-focaform]"); if (!f) return; e.preventDefault(); e.stopImmediatePropagation(); const i = f.querySelector("#foca-in"), t = (i && i.value || "").trim(); if (!t || FOCA.busy) return; i.value = ""; FOCA.draft = ""; if (FOCA.draftKey) FOCA.drafts[FOCA.draftKey] = ""; focaSend(t); }, true);
 addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-foca]"); if (!b) return; const a = b.dataset.foca, C = FOCA.cut; if (!C) return;
   const stop = () => { e.preventDefault(); e.stopImmediatePropagation(); };
   if (a === "mode") { stop(); const m = b.dataset.m; if (FOCA.busy) return;
@@ -17515,6 +17684,126 @@ addEventListener("click", e => { const b = e.target.closest && e.target.closest(
 addEventListener("click", e => { const b = e.target.closest && e.target.closest('[data-act="ask"]'); if (!b || b.closest("#tutor") || b.closest("#focapanel")) return; const C = focaCtx(); if (!C || !C.key.startsWith("s:")) return;
   e.preventDefault(); e.stopImmediatePropagation(); if (!FOCA.open) focaOpen(); setTimeout(() => focaSend(focaPick(C) !== null && C.correct === false ? "¿Por qué mi respuesta es incorrecta y cómo debí razonarlo?" : "¿Por qué esta es la respuesta correcta?"), 60); }, true);
 const AF36 = { focaDossier, focaSystem, focaDomain, focaSend, focaLocal, focaConv, focaReveal, focaPick, FOCA_MODES };
+
+/* ---- reading_v37.js ---- */
+/* =====================================================================
+   v37 · Lectura y accesibilidad, campos de escritura en modos nocturnos y presentación de Foca
+   Auditoría (v36):
+   - El tamaño se aplicaba con --fs-scale sobre el html (correcto), pero no existía control de grosor:
+     los textos con peso 600–700 (etiquetas, botones, chips, encabezados) crecían con el tamaño y se percibían
+     «más negros». Además, con familias sin ciertos pesos el navegador sintetizaba negritas falsas.
+   - Solo 4 tamaños, 3 interlineados, sin elección de familia, grosor, espaciado ni alineación.
+   - El campo del chat de Foca usaba un color de fondo con una variable inexistente (--card) que caía en blanco,
+     mientras el texto heredaba el color claro del tema: texto casi invisible en los 15 modos nocturnos.
+   - Los placeholders usaban --muted: en temas claros quedaban por debajo de 3:1.
+   ===================================================================== */
+if (!document.documentElement.lang) document.documentElement.lang = "es";
+const RD_FONTS = [
+  ["", "Del tema", "", [200, 300, 400, 500, 600, 700], "Usa la tipografía de tu estilo visual"],
+  ["system", "Sistema", 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif', [300, 400, 500, 600, 700], "La del dispositivo; carga inmediata"],
+  ["questrial", "Questrial", '"AF Questrial", "Questrial", system-ui, sans-serif', [400], "Geométrica, limpia y ligera"],
+  ["montserrat", "Montserrat", '"AF Montserrat", "Montserrat", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Geométrica, amplia"],
+  ["inter", "Inter", '"AF Inter", "Inter", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Neutra, pensada para pantalla"],
+  ["lato", "Lato", '"AF Lato", "Lato", system-ui, sans-serif', [300, 400, 700], "Humanista, cálida"],
+  ["open-sans", "Open Sans", '"AF Open Sans", "Open Sans", system-ui, sans-serif', [300, 400, 500, 600, 700], "Abierta y muy legible"],
+  ["nunito-sans", "Nunito Sans", '"AF Nunito Sans", "Nunito Sans", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Suave, sin terminaciones redondas"],
+  ["source-sans-3", "Source Sans 3", '"AF Source Sans 3", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Sobria, para textos largos"],
+  ["roboto", "Roboto", '"AF Roboto", Roboto, system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Compacta y familiar"],
+  ["ibm-plex-sans", "IBM Plex Sans", '"AF IBM Plex Sans", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Técnica y precisa"],
+  ["lexend", "Lexend", '"AF Lexend", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Diseñada para fluidez lectora"],
+  ["atkinson-hyperlegible", "Atkinson Hyperlegible", '"AF Atkinson Hyperlegible", system-ui, sans-serif', [400, 700], "Máxima distinción entre letras (baja visión)"],
+  ["literata", "Literata", '"AF Literata", Georgia, serif', [200, 300, 400, 500, 600, 700], "Serifa para lectura prolongada"] ];
+const RD_BY = Object.fromEntries(RD_FONTS.map(f => [f[0], f]));
+const RD_SIZES = [[12, "Extra pequeño"], [13, "Pequeño"], [14.5, "Normal"], [15.5, "Mediano"], [16.5, "Mediano grande"], [18, "Grande"], [20, "Extra grande"], [23, "Muy grande"]];
+const RD_WEIGHTS = [[200, "Extra ligero"], [300, "Ligero"], [400, "Normal"], [500, "Medio"], [600, "Seminegrita"], [700, "Negrita"]];
+const RD_LH = { compacto: 1.35, normal: 1.5, comodo: 1.65, amplio: 1.85 };
+const RD_LS = { compacto: "-0.01em", normal: "0em", ligero: "0.012em", amplio: "0.03em" };
+const RD_BASE = 14.4; /* tamaño del texto de lectura con escala 1 (body = .9rem) */
+Object.assign(UI_DEF, { fBody: "", fHead: "", px: 0, fw: 400, lhv: 1.6, ls: "normal", align: "left" });
+function rdPx(u) { u = u || uiP(); return u.px || +(RD_BASE * (u.fs || (S.prefs.big ? 1.12 : 1))).toFixed(1); }
+function rdWeights(u) { u = u || uiP(); const f = RD_BY[u.fBody || ""] || RD_FONTS[0]; return f[3]; }
+function rdApply() { const u = uiP(), h = document.documentElement, st = h.style;
+  st.setProperty("--fs-scale", (rdPx(u) / RD_BASE).toFixed(4));
+  const fb = RD_BY[u.fBody]; if (fb && fb[2]) st.setProperty("--f-body", fb[2]); else st.removeProperty("--f-body");
+  const fhKey = u.fHead === "same" ? u.fBody : u.fHead, fh = RD_BY[fhKey]; if (fh && fh[2]) st.setProperty("--f-display", fh[2]); else st.removeProperty("--f-display");
+  const ws = rdWeights(u), fw = ws.reduce((a, b) => Math.abs(b - (u.fw || 400)) < Math.abs(a - (u.fw || 400)) ? b : a, ws[0]); st.setProperty("--fw-body", fw);
+  st.setProperty("--lh", u.lh === "custom" ? String(u.lhv || 1.6) : String(RD_LH[u.lh] || 1.5));
+  st.setProperty("--ls", RD_LS[u.ls] || "0em"); h.classList.toggle("rd-justify", u.align === "justify"); }
+{ const _aa37 = applyAppearance; applyAppearance = function () { const r = _aa37.apply(this, arguments); try { rdApply(); } catch (e) {} return r; }; }
+
+/* ---------- configuración ---------- */
+const RD_PREV = `<h3 class="rdph">Muros de carga y planta libre</h3><p>Durante siglos, los muros de carga hicieron dos trabajos a la vez: sostener el edificio y cerrar el espacio. Por eso las ventanas eran pequeñas y la distribución de los cuartos dependía de dónde caían los apoyos. Con el concreto armado y el acero, la estructura pudo concentrarse en columnas y losas, y el muro quedó libre para dividir o abrirse a la luz. A esa separación entre estructura y cerramiento se le llama <b>planta libre</b>, y es uno de los principios que Le Corbusier resumió en sus cinco puntos de 1926.</p><p>Cuando leas un plano, ubica primero los ejes y las columnas: te dirán cómo baja la carga hasta la cimentación. Después revisa qué muros son divisorios y cuáles trabajan. La carga sobre una columna se estima con su área tributaria: <code class="mdc">P = w · A</code>.</p>`;
+settingsReading = function () { const u = uiP(), px = rdPx(u), ws = rdWeights(u), lhv = u.lh === "custom" ? (u.lhv || 1.6) : (RD_LH[u.lh] || 1.5);
+  const chip = (k, v, n, cur, extra = "") => `<button class="tvchip ${String(cur) === String(v) ? "on" : ""}" data-act="rd-set" data-k="${k}" data-v="${v}" aria-pressed="${String(cur) === String(v)}" ${extra}>${n}</button>`;
+  const fontCard = (f, cur, k) => `<button class="rdfont ${cur === f[0] ? "on" : ""}" data-act="rd-set" data-k="${k}" data-v="${f[0]}" aria-pressed="${cur === f[0]}"><span class="rdfont-aa" style="font-family:${f[2] ? esc(f[2]) : "var(--f-body)"}">Aa</span><b style="font-family:${f[2] ? esc(f[2]) : "inherit"}">${esc(f[1])}</b><span class="tiny muted">${esc(f[4])}</span></button>`;
+  const presetOn = RD_SIZES.some(([v]) => Math.abs(v - px) < .01);
+  return `<section class="card stack rdset" style="gap:18px"><h2>Lectura y accesibilidad</h2>
+  <div class="rdsec"><h3>Tipografía</h3><p class="tiny muted">Para el texto de lectura (enunciados, lecciones, Foca, opciones). Los títulos pueden usar otra.</p>
+    <div class="rdfonts" role="group" aria-label="Tipografía del texto">${RD_FONTS.map(f => fontCard(f, u.fBody || "", "fBody")).join("")}</div>
+    <label class="rdrow"><span class="small"><b>Títulos</b></span><select class="rosel" data-rd-sel="fHead" aria-label="Tipografía de los títulos"><option value="" ${!u.fHead ? "selected" : ""}>Del tema</option><option value="same" ${u.fHead === "same" ? "selected" : ""}>Igual que el texto</option>${RD_FONTS.filter(f => f[0]).map(f => `<option value="${f[0]}" ${u.fHead === f[0] ? "selected" : ""}>${esc(f[1])}</option>`).join("")}</select></label></div>
+  <div class="rdsec"><h3>Tamaño y grosor</h3>
+    <div class="tvmodes" role="group" aria-label="Tamaño del texto">${RD_SIZES.map(([v, n]) => chip("px", v, n, presetOn ? px : -1)).join("")}<button class="tvchip ${presetOn ? "" : "on"}" data-act="rd-custom" aria-pressed="${!presetOn}">Personalizado</button></div>
+    <label class="rdrow"><span class="small">Tamaño exacto</span><input type="range" min="12" max="30" step="0.5" value="${px}" data-rd-range="px" aria-label="Tamaño del texto en píxeles"><span class="small num" id="rd-px">${px} px</span></label>
+    <p class="eyebrow" style="margin-top:4px">Grosor del texto</p><div class="tvmodes" role="group" aria-label="Grosor del texto">${RD_WEIGHTS.map(([v, n]) => ws.includes(v) ? chip("fw", v, n, u.fw || 400) : `<button class="tvchip" disabled title="Esta tipografía no tiene este grosor">${n}</button>`).join("")}</div>
+    <p class="tiny muted">El grosor es independiente del tamaño. Solo se ofrecen los grosores que existen en la tipografía elegida; las negritas de los conceptos clave se mantienen más marcadas que el texto.</p></div>
+  <div class="rdsec"><h3>Comodidad de lectura</h3>
+    <p class="eyebrow">Interlineado</p><div class="tvmodes">${[["compacto", "Compacto"], ["normal", "Normal"], ["comodo", "Cómodo"], ["amplio", "Amplio"], ["custom", "Personalizado"]].map(([v, n]) => chip("lh", v, n, u.lh || "normal")).join("")}</div>
+    ${u.lh === "custom" ? `<label class="rdrow"><span class="small">Interlineado exacto</span><input type="range" min="1.2" max="2.2" step="0.05" value="${lhv}" data-rd-range="lhv" aria-label="Interlineado"><span class="small num" id="rd-lhv">${lhv}</span></label>` : ""}
+    <p class="eyebrow">Espaciado entre letras</p><div class="tvmodes">${[["compacto", "Compacto"], ["normal", "Normal"], ["ligero", "Ligero"], ["amplio", "Amplio"]].map(([v, n]) => chip("ls", v, n, u.ls || "normal")).join("")}</div>
+    <p class="eyebrow">Ancho de lectura</p><div class="tvmodes">${[["estrecha", "Estrecho"], ["normal", "Normal"], ["amplia", "Amplio"]].map(([v, n]) => chip("width", v, n, u.width)).join("")}</div>
+    <p class="eyebrow">Alineación</p><div class="tvmodes">${chip("align", "left", "Izquierda", u.align || "left")}${chip("align", "justify", "Justificada", u.align || "left")}</div>
+    <p class="tiny muted">La justificación solo se aplica a párrafos largos de lecciones, lecturas y Foca, con separación silábica; en pantallas angostas se mantiene a la izquierda para evitar huecos.</p>
+    <p class="eyebrow">Densidad de la interfaz</p><div class="tvmodes">${[["compacta", "Compacta"], ["normal", "Normal"], ["espaciosa", "Espaciosa"]].map(([v, n]) => `<button class="tvchip ${u.dens === v ? "on" : ""}" data-act="ux-set" data-k="dens" data-v="${v}">${n}</button>`).join("")}</div></div>
+  <div class="rdsec"><h3>Vista previa</h3><div class="readprev rdprev" aria-live="polite">${RD_PREV}</div><p class="tiny muted">Es exactamente como se verán lecciones, enunciados y explicaciones en toda ArquiFoca.</p></div>
+  <div class="rdsec"><h3>Más opciones</h3>
+    <label class="check"><input type="checkbox" data-ux="hc" ${u.hc ? "checked" : ""}><span class="ct"><b>Contraste aumentado</b><span class="tiny muted">Textos secundarios y bordes más marcados.</span></span></label>
+    <label class="check"><input type="checkbox" data-act="pref" data-k="calm" ${S.prefs.calm ? "checked" : ""}><span class="ct"><b>Reducir movimiento</b><span class="tiny muted">Sin confeti, rebotes ni transiciones.</span></span></label>
+    <label class="check"><input type="checkbox" data-ux="nodeco" ${u.nodeco ? "checked" : ""}><span class="ct"><b>Reducir elementos decorativos</b><span class="tiny muted">Quita fondos y destellos de adorno.</span></span></label></div>
+  <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn primary" data-act="rd-save">${icon("check")}Guardar configuración</button><button class="btn ghost" data-act="rd-reset">Restaurar valores predeterminados</button></div>
+  <p class="tiny muted">Los cambios se aplican al momento y se guardan en tu progreso: se conservan al cambiar de sección, al recargar y al entrar desde otro dispositivo con tu cuenta.</p></section>`; };
+const RD_KEYS = ["fBody", "fHead", "px", "fw", "lh", "lhv", "ls", "width", "align", "fs", "dens"];
+function rdSet(k, v, save) { S.prefs.ui = { ...uiP(), [k]: v }; if (k === "px") S.prefs.ui.fs = 0; if (k === "fBody") { const ws = rdWeights(S.prefs.ui); if (!ws.includes(S.prefs.ui.fw || 400)) S.prefs.ui.fw = ws.includes(400) ? 400 : ws[0]; }
+  applyAppearance(); if (save) { lastShellKey = ""; commit(); } }
+addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-act]"); if (!b) return; const a = b.dataset.act; if (!/^rd-/.test(a)) return; e.preventDefault(); e.stopImmediatePropagation();
+  if (a === "rd-set") { const k = b.dataset.k; let v = b.dataset.v; if (k === "px" || k === "fw") v = +v; rdSet(k, v, true); }
+  else if (a === "rd-custom") { const r = document.querySelector('[data-rd-range="px"]'); if (r) r.focus(); return; }
+  else if (a === "rd-save") { commit(); toast("Configuración de lectura guardada"); return; }
+  else if (a === "rd-reset") { const d = {}; RD_KEYS.forEach(k => d[k] = UI_DEF[k]); S.prefs.ui = { ...uiP(), ...d }; S.prefs.big = false; applyAppearance(); lastShellKey = ""; commit(); toast("Lectura restaurada a los valores predeterminados"); } }, true);
+document.addEventListener("input", e => { const t = e.target; if (!t || !t.dataset) return; if (t.dataset.rdRange) { const k = t.dataset.rdRange, v = +t.value; S.prefs.ui = { ...uiP(), [k]: v, ...(k === "px" ? { fs: 0 } : {}) }; rdApply(); const lab = document.getElementById("rd-" + k); if (lab) lab.textContent = k === "px" ? `${v} px` : v; } });
+document.addEventListener("change", e => { const t = e.target; if (!t || !t.dataset) return; if (t.dataset.rdRange) { commit(); render(); } else if (t.dataset.rdSel) rdSet(t.dataset.rdSel, t.value, true); });
+
+/* ---------- Foca y Tutor: presentación estructurada y segura ---------- */
+const FX_CALL = [[/^concepto( clave)?$/i, "concepto", "Concepto clave"], [/^importante( recordar)?$|^recuerda$/i, "importante", "Importante recordar"], [/^error( frecuente| común)?$/i, "error", "Error frecuente"], [/^ejemplo( práctico)?$/i, "ejemplo", "Ejemplo práctico"], [/^conclusi[oó]n$|^en resumen$|^resumen$/i, "conclusion", "Conclusión"], [/^paso a paso$/i, "pasos", "Paso a paso"], [/^nota$|^fuente$|^referencia(s)?$/i, "nota", null]];
+function fxInline(t) { return t.replace(/`([^`]+)`/g, '<code class="mdc">$1</code>').replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,;:!?]|$)/g, "$1<i>$2</i>").replace(/(\w)\^(\d+)/g, "$1<sup>$2</sup>"); }
+function fxBlocks(L) { const out = []; let list = null, para = [], i = 0, hid = 0;
+  const flushP = () => { if (para.length) { out.push(`<p>${fxInline(para.join(" "))}</p>`); para = []; } }, flushL = () => { if (list) { out.push(`<${list.t} class="fx-list">${list.items.map(x => `<li>${fxInline(x)}</li>`).join("")}</${list.t}>`); list = null; } }, flush = () => { flushP(); flushL(); };
+  while (i < L.length) { const l = L[i], tl = l.trim(); let m;
+    if (/^```/.test(tl)) { flush(); const lang = tl.slice(3).trim().toLowerCase(), buf = []; i++; while (i < L.length && !/^```/.test(L[i].trim())) buf.push(L[i++]); i++;
+      out.push(lang && !/^(formula|fórmula|math|calc)$/.test(lang) ? `<pre class="fx-code">${buf.join("\n")}</pre>` : `<div class="fx-formula">${buf.map(x => `<div>${fxInline(x)}</div>`).join("")}</div>`); continue; }
+    if ((m = tl.match(/^:::\s*(.+)$/))) { flush(); const title = m[1], buf = []; i++; while (i < L.length && L[i].trim() !== ":::") buf.push(L[i++]); i++; out.push(`<details class="fx-more"><summary>${fxInline(title)}</summary><div class="fx-more-in">${fxBlocks(buf).html}</div></details>`); continue; }
+    if (/^&gt;/.test(tl)) { flush(); const buf = []; while (i < L.length && /^&gt;/.test(L[i].trim())) buf.push(L[i++].trim().replace(/^&gt;\s?/, ""));
+      let cls = "nota", lab = null; const lm = buf[0].match(/^\*\*([^*]+?):?\*\*:?\s*(.*)$/);
+      if (lm) { const name = lm[1].replace(/:$/, "").trim(), hit = FX_CALL.find(([re]) => re.test(name)); cls = hit ? hit[1] : "nota"; lab = hit && hit[2] ? hit[2] : name; buf[0] = lm[2]; }
+      out.push(`<aside class="fx-call fx-${cls}">${lab ? `<span class="fx-lab">${esc(lab)}</span>` : ""}${fxBlocks(buf).html}</aside>`); continue; }
+    if (/^\|.*\|$/.test(tl)) { flush(); const rows = []; while (i < L.length && /^\|.*\|$/.test(L[i].trim())) { const r = L[i].trim(); if (!/^\|[\s:|-]+\|$/.test(r)) rows.push(r.slice(1, -1).split("|").map(c => c.trim())); i++; }
+      if (rows.length) { const H = rows[0]; out.push(`<div class="fx-tbl ${H.length > 2 ? "fx-wide" : ""}"><table><thead><tr>${H.map(c => `<th>${fxInline(c)}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r => `<tr>${r.map((c, k) => `<td data-l="${(H[k] || "").replace(/\*\*/g, "").replace(/"/g, "&quot;")}">${fxInline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`); } continue; }
+    if (!tl) { flush(); i++; continue; }
+    if (/^(-{3,}|\*{3,})$/.test(tl)) { flush(); out.push('<hr class="fx-hr">'); i++; continue; }
+    if ((m = tl.match(/^(#{1,4})\s+(.+)/))) { flush(); const lv = m[1].length <= 2 ? 3 : 4, id = "fxh" + (++hid); out.push(`<h${lv} class="fx-h fx-h${lv}" data-fxh="${id}">${fxInline(m[2].replace(/\*\*/g, ""))}</h${lv}>`); i++; continue; }
+    if ((m = tl.match(/^(?:\*\*)?Resultado final:?(?:\*\*)?:?\s*(.+)$/i))) { flush(); out.push(`<div class="mdres"><span class="tiny">Resultado final</span><b>${fxInline(m[1].replace(/\*\*/g, ""))}</b></div>`); i++; continue; }
+    if (/^`[^`]+`$/.test(tl)) { flush(); out.push(`<div class="fx-formula"><div>${fxInline(tl.slice(1, -1))}</div></div>`); i++; continue; }
+    if ((m = tl.match(/^(\d+)[.)]\s+(.+)/))) { flushP(); if (!list || list.t !== "ol") { flushL(); list = { t: "ol", items: [] }; } list.items.push(m[2]); i++; continue; }
+    if ((m = tl.match(/^[-*•]\s+(.+)/))) { flushP(); if (!list || list.t !== "ul") { flushL(); list = { t: "ul", items: [] }; } list.items.push(m[1]); i++; continue; }
+    if (list && /^\s{2,}\S/.test(l)) { list.items[list.items.length - 1] += " " + tl; i++; continue; }
+    flushL(); para.push(tl); i++; }
+  flush(); return { html: out.join(""), hid }; }
+function focaRich(src) { const raw = String(src || "").replace(/\r/g, ""), L = esc(raw).split("\n"), r = fxBlocks(L);
+  let heads = [...r.html.matchAll(/<h4 class="fx-h fx-h4" data-fxh="(fxh\d+)">(.*?)<\/h4>/g)]; if (heads.length < 4) heads = [...r.html.matchAll(/<h[34] class="fx-h fx-h[34]" data-fxh="(fxh\d+)">(.*?)<\/h[34]>/g)].slice(1);
+  const idx = heads.length >= 4 && raw.length > 900 ? `<details class="fx-idx"><summary>Índice de la explicación</summary><ol>${heads.map(h => `<li><button type="button" data-fxgo="${h[1]}">${h[2].replace(/<[^>]+>/g, "")}</button></li>`).join("")}</ol></details>` : "";
+  return `<div class="fx">${idx}${r.html}</div>`; }
+tutorMd = focaRich; /* el Tutor IA general usa la misma presentación */
+addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-fxgo]"); if (!b) return; e.preventDefault(); const box = b.closest(".fcmd, .msg, .fcbody") || document, h = box.querySelector(`[data-fxh="${b.dataset.fxgo}"]`) || document.querySelector(`[data-fxh="${b.dataset.fxgo}"]`); if (h) h.scrollIntoView({ block: "start", behavior: document.documentElement.classList.contains("rm") ? "auto" : "smooth" }); }, true);
+const AF37 = { RD_FONTS, RD_SIZES, RD_WEIGHTS, rdApply, rdPx, rdWeights, rdSet, focaRich };
 
 boot();
 })();
