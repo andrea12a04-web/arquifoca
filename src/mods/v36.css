@@ -1,0 +1,14 @@
+/* v36 Foca Tutora: chat legible con formato */
+#focapanel .fcform{display:flex;gap:8px;align-items:flex-end}
+#focapanel .fcform textarea{flex:1;resize:none;min-height:40px;max-height:140px;padding:9px 12px;border-radius:14px;border:1px solid var(--line,#d9d2c5);background:var(--card,#fff);color:inherit;font:inherit;line-height:1.4}
+#focapanel .fcform textarea:focus-visible{outline:2px solid var(--accent,#c96);outline-offset:1px}
+#focapanel .fcmsg{max-width:100%;overflow-wrap:anywhere}
+#focapanel .fcmsg.ai .fcmd{line-height:1.55}
+#focapanel .fcmsg.ai .fcmd h2,#focapanel .fcmsg.ai .fcmd h3{font-size:1rem;margin:.7em 0 .3em}
+#focapanel .fcmsg.ai .fcmd ul,#focapanel .fcmsg.ai .fcmd ol{padding-left:1.2em;margin:.35em 0}
+#focapanel .fcmsg.ai .fcmd code{white-space:pre-wrap;padding:1px 5px;border-radius:6px;background:color-mix(in srgb,var(--accent,#c96) 12%,transparent)}
+#focapanel .fcmsg.ai .fcmd table{border-collapse:collapse;font-size:.85rem;display:block;overflow-x:auto}
+#focapanel .fcmsg.ai .fcmd td,#focapanel .fcmsg.ai .fcmd th{border:1px solid var(--line,#ddd);padding:3px 6px}
+#focapanel .fcmsg.err{border-left:3px solid var(--bad,#b3261e)}
+#focapanel .fcmsg .btn{margin-top:8px}
+#focapanel .fcopt[disabled]{opacity:.55}
