@@ -9,7 +9,7 @@ H = os.path.dirname(os.path.abspath(__file__))
 MODS = ["vocab_data.js", "vocab.js", "lessons_v34.js", "foca_v34.js", "audio_nav_v35.js", "foca_v36.js", "reading_v37.js"]          # orden de carga
 CSS = ["v34.css", "v35.css", "v36.css", "fonts_v37.css", "v37.css"]
 ANCHOR = "boot();\n})();"
-PATCHES = [
+PATCHES = [("family=Montserrat:wght@400;500;600;700", "family=Montserrat:wght@200;300;400;500;600;700"), ("family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&", "family=Outfit:wght@400;500;600;700&family=Inter:wght@200;300;400;500;600;700&family=Questrial&family=Lato:wght@300;400;700&family=Open+Sans:wght@300;400;500;600;700&family=Nunito+Sans:wght@200;300;400;500;600;700&family=Source+Sans+3:wght@200;300;400;500;600;700&family=Roboto:wght@200;300;400;500;600;700&family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@200;300;400;500;600;700&family=IBM+Plex+Sans:wght@200;300;400;500;600;700&family=Literata:wght@200;300;400;500;600;700&"), 
     ("const views = { cuenta: vCuenta,", "const views = { vocabulario: vVocabulario, cuenta: vCuenta,"),
 ]
 TEST_EXPOSE = """window.__AF = { get X37() { return typeof AF37 !== "undefined" ? AF37 : null; }, get X36() { return typeof AF36 !== "undefined" ? AF36 : null; }, get ctxObj() { return ctx; }, get X35() { return typeof AF35 !== "undefined" ? AF35 : null; }, get S() { return S; }, get UI() { return UI; }, render, go, LESSONS: typeof LESSONS !== "undefined" ? LESSONS : null,

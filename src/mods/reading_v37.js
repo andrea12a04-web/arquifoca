@@ -19,12 +19,12 @@ const RD_FONTS = [
   ["lato", "Lato", '"AF Lato", "Lato", system-ui, sans-serif', [300, 400, 700], "Humanista, cálida"],
   ["open-sans", "Open Sans", '"AF Open Sans", "Open Sans", system-ui, sans-serif', [300, 400, 500, 600, 700], "Abierta y muy legible"],
   ["nunito-sans", "Nunito Sans", '"AF Nunito Sans", "Nunito Sans", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Suave, sin terminaciones redondas"],
-  ["source-sans-3", "Source Sans 3", '"AF Source Sans 3", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Sobria, para textos largos"],
+  ["source-sans-3", "Source Sans 3", '"AF Source Sans 3", "Source Sans 3", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Sobria, para textos largos"],
   ["roboto", "Roboto", '"AF Roboto", Roboto, system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Compacta y familiar"],
-  ["ibm-plex-sans", "IBM Plex Sans", '"AF IBM Plex Sans", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Técnica y precisa"],
-  ["lexend", "Lexend", '"AF Lexend", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Diseñada para fluidez lectora"],
-  ["atkinson-hyperlegible", "Atkinson Hyperlegible", '"AF Atkinson Hyperlegible", system-ui, sans-serif', [400, 700], "Máxima distinción entre letras (baja visión)"],
-  ["literata", "Literata", '"AF Literata", Georgia, serif', [200, 300, 400, 500, 600, 700], "Serifa para lectura prolongada"] ];
+  ["ibm-plex-sans", "IBM Plex Sans", '"AF IBM Plex Sans", "IBM Plex Sans", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Técnica y precisa"],
+  ["lexend", "Lexend", '"AF Lexend", "Lexend", system-ui, sans-serif', [200, 300, 400, 500, 600, 700], "Diseñada para fluidez lectora"],
+  ["atkinson-hyperlegible", "Atkinson Hyperlegible", '"AF Atkinson Hyperlegible", "Atkinson Hyperlegible", system-ui, sans-serif', [400, 700], "Máxima distinción entre letras (baja visión)"],
+  ["literata", "Literata", '"AF Literata", "Literata", Georgia, serif', [200, 300, 400, 500, 600, 700], "Serifa para lectura prolongada"] ];
 const RD_BY = Object.fromEntries(RD_FONTS.map(f => [f[0], f]));
 const RD_SIZES = [[12, "Extra pequeño"], [13, "Pequeño"], [14.5, "Normal"], [15.5, "Mediano"], [16.5, "Mediano grande"], [18, "Grande"], [20, "Extra grande"], [23, "Muy grande"]];
 const RD_WEIGHTS = [[200, "Extra ligero"], [300, "Ligero"], [400, "Normal"], [500, "Medio"], [600, "Seminegrita"], [700, "Negrita"]];
